@@ -2,12 +2,10 @@
   "FileVersion": 3,
   "EngineAssociation": "5.9",
   "Category": "Games",
-  "Description": "STRADA World - a standalone open-world environment project. Environment only; no vehicle gameplay systems.",
-  "Modules": [],
+  "Description": "STRADA World - a procedural open-world environment project.",
+  "Modules": [{"Name":"STRADA_World","Type":"Runtime","LoadingPhase":"Default"}],
   "Plugins": [
-    {
-      "Name": "PCG",
-      "Enabled": true
-    }
+    {"Name":"PCG","Enabled":true},
+    {"Name":"ProceduralMeshComponent","Enabled":true}
   ]
 }
