@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "STRADA World - a standalone open-world environment project. Environment only; no vehicle gameplay systems.",
+  "Modules": [],
+  "Plugins": [
+    {
+      "Name": "PCG",
+      "Enabled": true
+    }
+  ]
+}
